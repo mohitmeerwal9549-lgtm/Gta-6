@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>NEON CITY — Online 3D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading"><div class="logo">NEON CITY</div><div class="loadbar"><i></i></div><p>BUILDING YOUR WORLD...</p></div>
+<div id="hud">
+  <header><div class="brand">NEON<span> CITY</span></div><div class="online"><i></i><b id="count">1</b> ONLINE</div></header>
+  <div class="mission"><small>OPEN WORLD / FREE ROAM</small><strong>Explore the city</strong><span>Find other players and roam together.</span></div>
+  <div class="stats"><div><small>ZONE</small><b>DOWNTOWN</b></div><div><small>STATUS</small><b id="status">CONNECTING</b></div></div>
+  <div id="chatlog"></div>
+  <div class="chat"><input id="chatinput" maxlength="120" placeholder="Say something..."><button id="send">SEND</button></div>
+  <div class="help">WASD MOVE <span>•</span> SHIFT SPRINT <span>•</span> DRAG TO LOOK</div>
+</div>
+<div id="crosshair">+</div>
+<div id="joystick"><div id="stick"></div></div>
+<div id="lookzone"></div>
+<div id="mobilehint">MOVE <span>·</span> DRAG RIGHT SIDE TO LOOK</div>
+<script src="/socket.io/socket.io.js"></script>
+<script type="module" src="game.js"></script>
+</body></html>
